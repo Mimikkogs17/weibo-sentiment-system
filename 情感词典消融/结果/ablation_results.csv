@@ -1,0 +1,4 @@
+﻿gamma,val_accuracy,val_f1_macro
+0.1,1.0,1.0
+0.3,1.0,1.0
+0.5,1.0,1.0
